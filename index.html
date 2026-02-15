@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Akira | Cozy Tree Portfolio</title>
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Simple Loading Screen -->
+    <div class="loading-screen" id="loadingScreen">
+        <div class="tree-loader">
+            <div class="tree">
+                <div class="tree-trunk"></div>
+                <div class="tree-leaves">
+                    <div class="leaf"></div>
+                    <div class="leaf"></div>
+                    <div class="leaf"></div>
+                    <div class="leaf"></div>
+                </div>
+            </div>
+            <p>Loading...</p>
+        </div>
+    </div>
+
+    <!-- Main Container -->
+    <div class="container">
+        <!-- Sidebar / Navigation -->
+        <aside class="sidebar">
+            <div class="profile">
+                <div class="avatar-frame">
+                    <div class="avatar">
+                        <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=Akira" alt="Akira">
+                    </div>
+                    <div class="leaf-decoration"></div>
+                </div>
+                
+                <h1 class="name">Akira</h1>
+                <p class="title">18 y/o Developer</p>
+                <p class="birth">Born Feb 14, 2008</p>
+                
+                <div class="contact-info">
+                    <a href="mailto:joanorarc890@gmail.com" class="contact-item">
+                        <i class="far fa-envelope"></i>
+                        <span>joanorarc890@gmail.com</span>
+                    </a>
+                    <a href="https://t.me/FynnXz" target="_blank" class="contact-item">
+                        <i class="fab fa-telegram"></i>
+                        <span>@FynnXz</span>
+                    </a>
+                    <a href="https://github.com/Zen-Is-Aura" target="_blank" class="contact-item">
+                        <i class="fab fa-github"></i>
+                        <span>Zen-Is-Aura</span>
+                    </a>
+                </div>
+            </div>
+            
+            <nav class="nav-menu">
+                <a href="#home" class="nav-link active">
+                    <i class="fas fa-tree"></i>
+                    <span>Home</span>
+                </a>
+                <a href="#about" class="nav-link">
+                    <i class="fas fa-leaf"></i>
+                    <span>About</span>
+                </a>
+                <a href="#skills" class="nav-link">
+                    <i class="fas fa-code"></i>
+                    <span>Skills</span>
+                </a>
+                <a href="#projects" class="nav-link">
+                    <i class="fas fa-folder-tree"></i>
+                    <span>Projects</span>
+                </a>
+                <a href="#contact" class="nav-link">
+                    <i class="fas fa-compass"></i>
+                    <span>Contact</span>
+                </a>
+            </nav>
+            
+            <div class="sidebar-footer">
+                <p>© 2026 Akira</p>
+                <p>Made with 🌱 in Myanmar</p>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Home Section -->
+            <section id="home" class="section home-section">
+                <div class="home-content">
+                    <div class="welcome-badge">
+                        <span class="badge">
+                            <i class="fas fa-tree"></i> 
+                            3 Years Experience
+                        </span>
+                        <span class="badge">
+                            <i class="fas fa-seedling"></i> 
+                            Always Growing
+                        </span>
+                    </div>
+                    
+                    <h2 class="greeting">Hello, I'm</h2>
+                    <h1 class="name-large">Akira</h1>
+                    
+                    <div class="typing-container">
+                        <span class="static-text">I build </span>
+                        <span class="typing-text" id="typingText"></span>
+                    </div>
+                    
+                    <p class="description">
+                        A passionate developer who loves turning ideas into reality. 
+                        Just like a tree, I believe in growing strong roots and reaching for the sky.
+                    </p>
+                    
+                    <div class="cta-buttons">
+                        <a href="#projects" class="btn primary">
+                            <i class="fas fa-folder-tree"></i>
+                            See My Work
+                        </a>
+                        <a href="#contact" class="btn secondary">
+                            <i class="fas fa-compass"></i>
+                            Let's Connect
+                        </a>
+                    </div>
+                    
+                    <!-- Floating leaves decoration -->
+                    <div class="floating-leaf leaf-1"></div>
+                    <div class="floating-leaf leaf-2"></div>
+                    <div class="floating-leaf leaf-3"></div>
+                </div>
+                
+                <!-- Tree illustration -->
+                <div class="tree-illustration">
+                    <div class="big-tree">
+                        <div class="tree-base"></div>
+                        <div class="tree-canopy">
+                            <div class="canopy-layer"></div>
+                            <div class="canopy-layer"></div>
+                            <div class="canopy-layer"></div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- About Section -->
+            <section id="about" class="section about-section">
+                <h2 class="section-title">
+                    <i class="fas fa-leaf"></i>
+                    About Me
+                </h2>
+                
+                <div class="about-cards">
+                    <div class="about-card">
+                        <div class="card-icon">
+                            <i class="fas fa-calendar-alt"></i>
+                        </div>
+                        <h3>Birthday</h3>
+                        <p>February 14, 2008</p>
+                        <span class="card-tag">18 years young</span>
+                    </div>
+                    
+                    <div class="about-card">
+                        <div class="card-icon">
+                            <i class="fas fa-laptop-code"></i>
+                        </div>
+                        <h3>Experience</h3>
+                        <p>3 years of coding</p>
+                        <span class="card-tag">Self-taught</span>
+                    </div>
+                    
+                    <div class="about-card">
+                        <div class="card-icon">
+                            <i class="fas fa-tree"></i>
+                        </div>
+                        <h3>Location</h3>
+                        <p>Myanmar</p>
+                        <span class="card-tag">Remote</span>
+                    </div>
+                    
+                    <div class="about-card">
+                        <div class="card-icon">
+                            <i class="fas fa-heart"></i>
+                        </div>
+                        <h3>Passion</h3>
+                        <p>Building & Learning</p>
+                        <span class="card-tag">Every day</span>
+                    </div>
+                </div>
+                
+                <div class="story-box">
+                    <h3>My Story</h3>
+                    <p>Started coding at 15, now 18 with 3 years of experience. Like a tree growing from a seed, I've been nurturing my skills every day. Currently exploring new technologies and building projects that make a difference. I believe in clean code, continuous learning, and creating things that matter.</p>
+                    <div class="story-signature">
+                        <span>Akira</span>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Skills Section -->
+            <section id="skills" class="section skills-section">
+                <h2 class="section-title">
+                    <i class="fas fa-code"></i>
+                    Skills
+                </h2>
+                
+                <div class="skills-container">
+                    <div class="skill-item">
+                        <div class="skill-header">
+                            <i class="fab fa-python"></i>
+                            <span>Python</span>
+                            <span class="skill-level">85%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="width: 0%" data-width="85"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="skill-item">
+                        <div class="skill-header">
+                            <i class="fab fa-java"></i>
+                            <span>Java</span>
+                            <span class="skill-level">70%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="width: 0%" data-width="70"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="skill-item">
+                        <div class="skill-header">
+                            <i class="fab fa-html5"></i>
+                            <span>HTML/CSS</span>
+                            <span class="skill-level">80%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="width: 0%" data-width="80"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="skill-item">
+                        <div class="skill-header">
+                            <i class="fas fa-code"></i>
+                            <span>C++</span>
+                            <span class="skill-level">65%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="width: 0%" data-width="65"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="skill-item">
+                        <div class="skill-header">
+                            <i class="fab fa-js"></i>
+                            <span>JavaScript</span>
+                            <span class="skill-level">75%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="width: 0%" data-width="75"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="skill-item">
+                        <div class="skill-header">
+                            <i class="fab fa-git-alt"></i>
+                            <span>Git/GitHub</span>
+                            <span class="skill-level">80%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="width: 0%" data-width="80"></div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Projects Section - GitHub Repos -->
+            <section id="projects" class="section projects-section">
+                <h2 class="section-title">
+                    <i class="fas fa-folder-tree"></i>
+                    GitHub Projects
+                </h2>
+                
+                <div class="projects-grid" id="projectsGrid">
+                    <!-- Projects will be loaded from GitHub -->
+                </div>
+                
+                <div class="projects-loading" id="projectsLoading">
+                    <div class="mini-tree"></div>
+                    <p>Growing projects from GitHub...</p>
+                </div>
+            </section>
+
+            <!-- Contact Section -->
+            <section id="contact" class="section contact-section">
+                <h2 class="section-title">
+                    <i class="fas fa-compass"></i>
+                    Find Me
+                </h2>
+                
+                <div class="contact-grid">
+                    <a href="mailto:joanorarc890@gmail.com" class="contact-card" target="_blank">
+                        <div class="contact-icon">
+                            <i class="far fa-envelope"></i>
+                        </div>
+                        <h3>Email</h3>
+                        <p>joanorarc890@gmail.com</p>
+                        <span class="contact-hint">Send a message</span>
+                    </a>
+                    
+                    <a href="https://t.me/FynnXz" class="contact-card" target="_blank">
+                        <div class="contact-icon">
+                            <i class="fab fa-telegram"></i>
+                        </div>
+                        <h3>Telegram</h3>
+                        <p>@FynnXz</p>
+                        <span class="contact-hint">Chat with me</span>
+                    </a>
+                    
+                    <a href="https://github.com/Zen-Is-Aura" class="contact-card" target="_blank">
+                        <div class="contact-icon">
+                            <i class="fab fa-github"></i>
+                        </div>
+                        <h3>GitHub</h3>
+                        <p>Zen-Is-Aura</p>
+                        <span class="contact-hint">See my code</span>
+                    </a>
+                </div>
+                
+                <div class="cozy-message">
+                    <i class="fas fa-tree"></i>
+                    <p>Feel free to reach out! I'm always open to new connections and conversations.</p>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
